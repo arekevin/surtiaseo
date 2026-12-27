@@ -272,7 +272,7 @@ h1, h2, h3, p {
   position: relative;
   overflow: hidden;
   background: var(--paper);
-  padding: 86px 0 78px;
+  padding: 80px 30px;
 }
 
 .hero-grid {
@@ -593,7 +593,7 @@ h2 em {
 ===================================================== */
 
 .section {
-  padding: 100px 0;
+  padding: 50px 0;
 }
 
 .section-heading {
@@ -744,7 +744,7 @@ h2 em {
 .brands-section {
   background: var(--deep);
   color: white;
-  padding: 83px 0;
+  padding: 60px 0;
   position: relative;
   overflow: hidden;
 }
@@ -820,7 +820,7 @@ h2 em {
 ===================================================== */
 
 .special-section {
-  padding: 90px 0;
+  padding: 80px 0;
   background: #f7f8f5;
 }
 
@@ -1314,7 +1314,7 @@ h2 em {
   /* Portada */
 
   .hero {
-    padding: 60px 0 45px;
+    padding: 50px 0 35px;
   }
 
   .hero-grid {
@@ -1441,7 +1441,7 @@ h2 em {
   /* Marcas */
 
   .brands-section {
-    padding: 65px 0;
+    padding: 55px 0;
   }
 
   .brands-layout {
@@ -1465,7 +1465,7 @@ h2 em {
   /* Pedidos especiales */
 
   .special-section {
-    padding: 60px 0;
+    padding: 40px 0;
   }
 
   .special-card {
