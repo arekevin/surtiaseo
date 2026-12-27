@@ -57,3 +57,20 @@ if (quoteForm) {
     if (feedback) feedback.textContent = 'Tu solicitud está lista en WhatsApp. Revisa el mensaje y presiona Enviar.';
   });
 }
+document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+  enlace.addEventListener('click', function (e) {
+    const idDestino = this.getAttribute('href');
+    
+    // Si el enlace es solo "#", evita saltar arriba y limpia la URL
+    if (idDestino === '#') {
+      e.preventDefault();
+      return;
+    }
+
+    const seccion = document.querySelector(idDestino);
+    if (seccion) {
+      e.preventDefault(); // Evita que aparezca "/#inicio" en la URL
+      seccion.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
